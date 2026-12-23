@@ -5,8 +5,9 @@ Exact Java LeetCode solutions submitted by **`rahulg_06`** on **December 23, 202
 - **Scope:** First 10 unique accepted problems solved today (`#1`–`#10`, out of 50 solved today in Java).
 - **Fidelity:** Each `Solution.java` is stored verbatim as submitted on LeetCode (no edits or renaming).
 
-## Progress Table (1 / 10)
+## Progress Table (2 / 10)
 
 | # | Problem | Difficulty | Lang | Time | Space | Runtime | Files |
 |---|---------|------------|------|------|-------|---------|-------|
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Java | O(n) | O(n) | 2 ms (Beats 99.36%) | [Code](./problems/0001-two-sum/Solution.java) · [Notes](./problems/0001-two-sum/README.md) |
+| 2 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | Medium | Java | O(max(m, n)) | O(max(m, n)) | 2 ms (Beats 99.59%) | [Code](./problems/0002-add-two-numbers/Solution.java) · [Notes](./problems/0002-add-two-numbers/README.md) |
