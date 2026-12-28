@@ -2,10 +2,10 @@
 
 Exact Java LeetCode solutions submitted by **`rahulg_06`** on **December 23, 2026**, committed **one problem per commit** with detailed explanations, variable mappings, step-by-step walkthroughs, edge cases, and complexity analysis.
 
-- **Scope:** `#1`–`#10` and `#20`–`#30` (21 unique accepted Java solutions).
+- **Scope:** `#1`–`#12` and `#20`–`#30` (23 unique accepted Java solutions).
 - **Fidelity:** Each `Solution.java` is stored verbatim as submitted on LeetCode (no edits or renaming).
 
-## Progress Table (21 / 21)
+## Progress Table (23 / 23)
 
 | # | Problem | Difficulty | Lang | Time | Space | Runtime | Files |
 |---|---------|------------|------|------|-------|---------|-------|
@@ -19,6 +19,8 @@ Exact Java LeetCode solutions submitted by **`rahulg_06`** on **December 23, 202
 | 8 | [String to Integer (atoi)](https://leetcode.com/problems/string-to-integer-atoi/) | Medium | Java | O(n) | O(1) | 2 ms (Beats 99.52%) | [Code](./problems/0008-string-to-integer-atoi/Solution.java) · [Notes](./problems/0008-string-to-integer-atoi/README.md) |
 | 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | Java | O(log₁₀ x) | O(1) | 16 ms (Beats 26.20%) | [Code](./problems/0009-palindrome-number/Solution.java) · [Notes](./problems/0009-palindrome-number/README.md) |
 | 10 | [Regular Expression Matching](https://leetcode.com/problems/regular-expression-matching/) | Hard | Java | O(m · n) | O(m · n) | 2 ms (Beats 83.30%) | [Code](./problems/0010-regular-expression-matching/Solution.java) · [Notes](./problems/0010-regular-expression-matching/README.md) |
+| 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Medium | Java | O(n) | O(1) | 5 ms (Beats 84.97%) | [Code](./problems/0011-container-with-most-water/Solution.java) · [Notes](./problems/0011-container-with-most-water/README.md) |
+| 12 | [Integer to Roman](https://leetcode.com/problems/integer-to-roman/) | Medium | Java | O(1) | O(1) | 6 ms (Beats 99.40%) | [Code](./problems/0012-integer-to-roman/Solution.java) · [Notes](./problems/0012-integer-to-roman/README.md) |
 | 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | Java | O(n) | O(n) | 1 ms (Beats 99.88%) | [Code](./problems/0020-valid-parentheses/Solution.java) · [Notes](./problems/0020-valid-parentheses/README.md) |
 | 21 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Easy | Java | O(m + n) | O(1) | 1 ms (Beats 21.91%) | [Code](./problems/0021-merge-two-sorted-lists/Solution.java) · [Notes](./problems/0021-merge-two-sorted-lists/README.md) |
 | 22 | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | Medium | Java | O(4ⁿ / √n) | O(n) | 1 ms (Beats 92.65%) | [Code](./problems/0022-generate-parentheses/Solution.java) · [Notes](./problems/0022-generate-parentheses/README.md) |
