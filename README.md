@@ -2,10 +2,10 @@
 
 Exact Java LeetCode solutions submitted by **`rahulg_06`** on **December 23, 2026**, committed **one problem per commit** with detailed explanations, variable mappings, step-by-step walkthroughs, edge cases, and complexity analysis.
 
-- **Scope:** `#1`–`#48` (48 unique accepted Java solutions).
+- **Scope:** `#1`–`#58` (58 unique accepted Java solutions).
 - **Fidelity:** Each `Solution.java` is stored verbatim as submitted on LeetCode (no edits or renaming).
 
-## Progress Table (48 / 48)
+## Progress Table (58 / 58)
 
 | # | Problem | Difficulty | Lang | Time | Space | Runtime | Files |
 |---|---------|------------|------|------|-------|---------|-------|
@@ -57,3 +57,13 @@ Exact Java LeetCode solutions submitted by **`rahulg_06`** on **December 23, 202
 | 46 | [Permutations](https://leetcode.com/problems/permutations/) | Medium | Java | O(n · n!) | O(n) | 1 ms (Beats 89.93%) | [Code](./problems/0046-permutations/Solution.java) · [Notes](./problems/0046-permutations/README.md) |
 | 47 | [Permutations II](https://leetcode.com/problems/permutations-ii/) | Medium | Java | O(n · n!) | O(n) | 3 ms (Beats 96.48%) | [Code](./problems/0047-permutations-ii/Solution.java) · [Notes](./problems/0047-permutations-ii/README.md) |
 | 48 | [Rotate Image](https://leetcode.com/problems/rotate-image/) | Medium | Java | O(n²) | O(1) | 0 ms (Beats 100.00%) | [Code](./problems/0048-rotate-image/Solution.java) · [Notes](./problems/0048-rotate-image/README.md) |
+| 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | Java | O(n · k log k) | O(n · k) | 7 ms (Beats 85.96%) | [Code](./problems/0049-group-anagrams/Solution.java) · [Notes](./problems/0049-group-anagrams/README.md) |
+| 50 | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | Medium | Java | O(log &#124;n&#124;) | O(1) | 1 ms (Beats 97.12%) | [Code](./problems/0050-powx-n/Solution.java) · [Notes](./problems/0050-powx-n/README.md) |
+| 51 | [N-Queens](https://leetcode.com/problems/n-queens/) | Hard | Java | O(n!) | O(n²) | 1 ms (Beats 99.86%) | [Code](./problems/0051-n-queens/Solution.java) · [Notes](./problems/0051-n-queens/README.md) |
+| 52 | [N-Queens II](https://leetcode.com/problems/n-queens-ii/) | Hard | Java | O(n!) | O(n) | 1 ms (Beats 92.28%) | [Code](./problems/0052-n-queens-ii/Solution.java) · [Notes](./problems/0052-n-queens-ii/README.md) |
+| 53 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | Medium | Java | O(n) | O(1) | 1 ms (Beats 100.00%) | [Code](./problems/0053-maximum-subarray/Solution.java) · [Notes](./problems/0053-maximum-subarray/README.md) |
+| 54 | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | Medium | Java | O(m · n) | O(1) | 0 ms (Beats 100.00%) | [Code](./problems/0054-spiral-matrix/Solution.java) · [Notes](./problems/0054-spiral-matrix/README.md) |
+| 55 | [Jump Game](https://leetcode.com/problems/jump-game/) | Medium | Java | O(n) | O(1) | 2 ms (Beats 98.76%) | [Code](./problems/0055-jump-game/Solution.java) · [Notes](./problems/0055-jump-game/README.md) |
+| 56 | [Merge Intervals](https://leetcode.com/problems/merge-intervals/) | Medium | Java | O(n log n) | O(n) | 8 ms (Beats 92.50%) | [Code](./problems/0056-merge-intervals/Solution.java) · [Notes](./problems/0056-merge-intervals/README.md) |
+| 57 | [Insert Interval](https://leetcode.com/problems/insert-interval/) | Medium | Java | O(n) | O(n) | 1 ms (Beats 99.77%) | [Code](./problems/0057-insert-interval/Solution.java) · [Notes](./problems/0057-insert-interval/README.md) |
+| 58 | [Length of Last Word](https://leetcode.com/problems/length-of-last-word/) | Easy | Java | O(n) | O(1) | 0 ms (Beats 100.00%) | [Code](./problems/0058-length-of-last-word/Solution.java) · [Notes](./problems/0058-length-of-last-word/README.md) |
