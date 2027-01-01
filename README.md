@@ -1,6 +1,6 @@
 # leetcode-solutions
 
-Exact Java LeetCode solutions submitted by **`rahulg_06`** on **December 23, 2026**, committed **one problem per commit** with detailed explanations, variable mappings, step-by-step walkthroughs, edge cases, and complexity analysis.
+Exact Java LeetCode solutions submitted by **`rahulg_06`** on **December 23 & December 28, 2026**, committed **one problem per commit** with detailed explanations, variable mappings, step-by-step walkthroughs, edge cases, and complexity analysis.
 
 - **Scope:** `#1`–`#58` (58 unique accepted Java solutions).
 - **Fidelity:** Each `Solution.java` is stored verbatim as submitted on LeetCode (no edits or renaming).
