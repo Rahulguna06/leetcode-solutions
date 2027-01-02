@@ -1,11 +1,11 @@
 # leetcode-solutions
 
-Exact Java LeetCode solutions submitted by **`rahulg_06`** on **December 23 & December 28, 2026**, committed **one problem per commit** with detailed explanations, variable mappings, step-by-step walkthroughs, edge cases, and complexity analysis.
+Exact Java LeetCode solutions submitted by **`rahulg_06`** on **December 23, December 28, 2026 & January 1, 2027**, committed **one problem per commit** with detailed explanations, variable mappings, step-by-step walkthroughs, edge cases, and complexity analysis.
 
-- **Scope:** `#1`–`#58` (58 unique accepted Java solutions).
+- **Scope:** `#1`–`#78` (78 unique accepted Java solutions: 14 Easy, 48 Medium, 16 Hard).
 - **Fidelity:** Each `Solution.java` is stored verbatim as submitted on LeetCode (no edits or renaming).
 
-## Progress Table (58 / 58)
+## Progress Table (78 / 78)
 
 | # | Problem | Difficulty | Lang | Time | Space | Runtime | Files |
 |---|---------|------------|------|------|-------|---------|-------|
@@ -67,3 +67,23 @@ Exact Java LeetCode solutions submitted by **`rahulg_06`** on **December 23 & De
 | 56 | [Merge Intervals](https://leetcode.com/problems/merge-intervals/) | Medium | Java | O(n log n) | O(n) | 8 ms (Beats 92.50%) | [Code](./problems/0056-merge-intervals/Solution.java) · [Notes](./problems/0056-merge-intervals/README.md) |
 | 57 | [Insert Interval](https://leetcode.com/problems/insert-interval/) | Medium | Java | O(n) | O(n) | 1 ms (Beats 99.77%) | [Code](./problems/0057-insert-interval/Solution.java) · [Notes](./problems/0057-insert-interval/README.md) |
 | 58 | [Length of Last Word](https://leetcode.com/problems/length-of-last-word/) | Easy | Java | O(n) | O(1) | 0 ms (Beats 100.00%) | [Code](./problems/0058-length-of-last-word/Solution.java) · [Notes](./problems/0058-length-of-last-word/README.md) |
+| 59 | [Spiral Matrix II](https://leetcode.com/problems/spiral-matrix-ii/) | Medium | Java | O(n²) | O(1) | 0 ms (Beats 100.00%) | [Code](./problems/0059-spiral-matrix-ii/Solution.java) · [Notes](./problems/0059-spiral-matrix-ii/README.md) |
+| 60 | [Permutation Sequence](https://leetcode.com/problems/permutation-sequence/) | Hard | Java | O(n²) | O(n) | 1 ms (Beats 99.88%) | [Code](./problems/0060-permutation-sequence/Solution.java) · [Notes](./problems/0060-permutation-sequence/README.md) |
+| 61 | [Rotate List](https://leetcode.com/problems/rotate-list/) | Medium | Java | O(n) | O(1) | 0 ms (Beats 100.00%) | [Code](./problems/0061-rotate-list/Solution.java) · [Notes](./problems/0061-rotate-list/README.md) |
+| 62 | [Unique Paths](https://leetcode.com/problems/unique-paths/) | Medium | Java | O(m · n) | O(n) | 0 ms (Beats 100.00%) | [Code](./problems/0062-unique-paths/Solution.java) · [Notes](./problems/0062-unique-paths/README.md) |
+| 63 | [Unique Paths II](https://leetcode.com/problems/unique-paths-ii/) | Medium | Java | O(m · n) | O(n) | 0 ms (Beats 100.00%) | [Code](./problems/0063-unique-paths-ii/Solution.java) · [Notes](./problems/0063-unique-paths-ii/README.md) |
+| 64 | [Minimum Path Sum](https://leetcode.com/problems/minimum-path-sum/) | Medium | Java | O(m · n) | O(n) | 3 ms (Beats 78.80%) | [Code](./problems/0064-minimum-path-sum/Solution.java) · [Notes](./problems/0064-minimum-path-sum/README.md) |
+| 65 | [Valid Number](https://leetcode.com/problems/valid-number/) | Hard | Java | O(n) | O(1) | 2 ms (Beats 99.54%) | [Code](./problems/0065-valid-number/Solution.java) · [Notes](./problems/0065-valid-number/README.md) |
+| 66 | [Plus One](https://leetcode.com/problems/plus-one/) | Easy | Java | O(n) | O(1) | 0 ms (Beats 100.00%) | [Code](./problems/0066-plus-one/Solution.java) · [Notes](./problems/0066-plus-one/README.md) |
+| 67 | [Add Binary](https://leetcode.com/problems/add-binary/) | Medium | Java | O(max(m, n)) | O(max(m, n)) | 2 ms (Beats 88.50%) | [Code](./problems/0067-add-binary/Solution.java) · [Notes](./problems/0067-add-binary/README.md) |
+| 68 | [Text Justification](https://leetcode.com/problems/text-justification/) | Hard | Java | O(T) | O(m) | 0 ms (Beats 100.00%) | [Code](./problems/0068-text-justification/Solution.java) · [Notes](./problems/0068-text-justification/README.md) |
+| 69 | [Sqrt(x)](https://leetcode.com/problems/sqrtx/) | Easy | Java | O(log x) | O(1) | 2 ms (Beats 98.47%) | [Code](./problems/0069-sqrtx/Solution.java) · [Notes](./problems/0069-sqrtx/README.md) |
+| 70 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | Easy | Java | O(n) | O(1) | 0 ms (Beats 100.00%) | [Code](./problems/0070-climbing-stairs/Solution.java) · [Notes](./problems/0070-climbing-stairs/README.md) |
+| 71 | [Simplify Path](https://leetcode.com/problems/simplify-path/) | Medium | Java | O(n) | O(n) | 4 ms (Beats 96.41%) | [Code](./problems/0071-simplify-path/Solution.java) · [Notes](./problems/0071-simplify-path/README.md) |
+| 72 | [Edit Distance](https://leetcode.com/problems/edit-distance/) | Medium | Java | O(c · d) | O(d) | 5 ms (Beats 83.74%) | [Code](./problems/0072-edit-distance/Solution.java) · [Notes](./problems/0072-edit-distance/README.md) |
+| 73 | [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/) | Medium | Java | O(b · c) | O(1) | 1 ms (Beats 99.99%) | [Code](./problems/0073-set-matrix-zeroes/Solution.java) · [Notes](./problems/0073-set-matrix-zeroes/README.md) |
+| 74 | [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) | Medium | Java | O(log(c · d)) | O(1) | 0 ms (Beats 100.00%) | [Code](./problems/0074-search-a-2d-matrix/Solution.java) · [Notes](./problems/0074-search-a-2d-matrix/README.md) |
+| 75 | [Sort Colors](https://leetcode.com/problems/sort-colors/) | Medium | Java | O(n) | O(1) | 0 ms (Beats 100.00%) | [Code](./problems/0075-sort-colors/Solution.java) · [Notes](./problems/0075-sort-colors/README.md) |
+| 76 | [Minimum Window Substring](https://leetcode.com/problems/minimum-window-substring/) | Hard | Java | O(c + d) | O(c) | 2 ms (Beats 100.00%) | [Code](./problems/0076-minimum-window-substring/Solution.java) · [Notes](./problems/0076-minimum-window-substring/README.md) |
+| 77 | [Combinations](https://leetcode.com/problems/combinations/) | Medium | Java | O(C(a, b) · b) | O(b) | 13 ms (Beats 99.12%) | [Code](./problems/0077-combinations/Solution.java) · [Notes](./problems/0077-combinations/README.md) |
+| 78 | [Subsets](https://leetcode.com/problems/subsets/) | Medium | Java | O(n · 2ⁿ) | O(n) | 1 ms (Beats 98.76%) | [Code](./problems/0078-subsets/Solution.java) · [Notes](./problems/0078-subsets/README.md) |
